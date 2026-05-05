@@ -7,11 +7,11 @@ const startAlignment = Alignment.topCenter;
 const endAlignment = Alignment.bottomCenter;
 
 class GradientContainer extends StatelessWidget {
-  var activeDiceImage='assets/images/dice-1.png';
   final Color color1;
   final Color color2;
   final Color color3;
-  GradientContainer(
+  
+ const GradientContainer(
     this.color1,
     this.color2,
     this.color3, {
